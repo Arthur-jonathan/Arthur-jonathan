@@ -29,7 +29,11 @@ Olá! Sou **Arthur Lima**, desenvolvedor focado em **Back-end Java, aplicações
 
 Uno **engenharia de software** (APIs REST bem estruturadas em Spring Boot, persistência relacional em MySQL/SQLite, integração com hardware Bluetooth/Arduino e aplicações web containerizadas com Docker) à **disciplina operacional da indústria** — padronização, rastreabilidade, controle de qualidade (**5S, 5W2H, Kaizen**) e gestão orientada por indicadores (**KPIs**).
 
-> **Teste sem instalar nada:** além do código-fonte completo nos repositórios, construí uma **[Central de Demos Interativas](https://arthur-jonathan.github.io/demos/index.html)** que virtualiza meus sistemas Spring Boot, aplicativos Android e sensores Arduino diretamente no navegador.
+> **Teste no navegador ou instale no seu celular Android:** além dos **[simuladores web interativos](https://arthur-jonathan.github.io/demos/index.html)**, os meus 3 aplicativos mobile possuem **Releases oficiais com `.apk` assinado** prontos para baixar e instalar diretamente em qualquer smartphone Android (7.0+):
+>
+> - **[⬇ Baixar ParkFlow-v1.0.apk](https://github.com/Arthur-jonathan/parkflow-android/releases/download/v1.0.0/ParkFlow-v1.0.apk)** *(Estacionamento · CameraX + QR Code + Bluetooth + Modo Autônomo)*
+> - **[⬇ Baixar EcoScan-v1.0.apk](https://github.com/Arthur-jonathan/ecoscan-android/releases/download/v1.0.0/EcoScan-v1.0.apk)** *(Scanner de Código de Barras + OpenFoodFacts API + SQLite)*
+> - **[⬇ Baixar QuizBandeiras-v1.0.apk](https://github.com/Arthur-jonathan/quiz-bandeiras-android/releases/download/v1.0.0/QuizBandeiras-v1.0.apk)** *(Jogo Mobile Educativo com Ranking)*
 
 ---
 
@@ -78,7 +82,8 @@ Uno **engenharia de software** (APIs REST bem estruturadas em Spring Boot, persi
         <code>Java 17</code> · <code>Spring Boot 3</code> · <code>MySQL</code> · <code>Android</code> · <code>Retrofit2</code> · <code>Bluetooth</code>
       </p>
       <p>
-        <a href="https://arthur-jonathan.github.io/demos/parkflow.html"><strong>Testar Simulador ▶</strong></a> ·
+        <a href="https://github.com/Arthur-jonathan/parkflow-android/releases/download/v1.0.0/ParkFlow-v1.0.apk"><strong>⬇ Baixar APK Android</strong></a> ·
+        <a href="https://arthur-jonathan.github.io/demos/parkflow.html">Simulador ▶</a> ·
         <a href="https://github.com/Arthur-jonathan/parkflow-api">Repo API</a> ·
         <a href="https://github.com/Arthur-jonathan/parkflow-android">Repo Android</a>
       </p>
@@ -107,13 +112,13 @@ Uno **engenharia de software** (APIs REST bem estruturadas em Spring Boot, persi
 | Repositório | Categoria | Arquitetura & Destaques Técnicos | Demonstração |
 | :--- | :--- | :--- | :--- |
 | **[parkflow-api](https://github.com/Arthur-jonathan/parkflow-api)** | Back-end REST | Java 17, Spring Boot 3, Spring Data JPA, DTOs, Bean Validation, controle de vagas/veículos e cálculo de permanência em MySQL. | [Simulador ▶](https://arthur-jonathan.github.io/demos/parkflow.html) |
-| **[parkflow-android](https://github.com/Arthur-jonathan/parkflow-android)** | Mobile Nativo | Android (Java), consumo REST via Retrofit2 + Gson, `SharedPreferences` dinâmico e driver Bluetooth para impressora térmica (`ImpressoraHelper`). | [Simulador ▶](https://arthur-jonathan.github.io/demos/parkflow.html) |
+| **[parkflow-android](https://github.com/Arthur-jonathan/parkflow-android)** | Mobile Nativo | Android (Java), Retrofit2 + Gson, modo autônomo local embutido e driver Bluetooth para impressora térmica (`ImpressoraHelper`). | [⬇ APK](https://github.com/Arthur-jonathan/parkflow-android/releases/download/v1.0.0/ParkFlow-v1.0.apk) · [Web ▶](https://arthur-jonathan.github.io/demos/parkflow.html) |
 | **[studio-gallery-web](https://github.com/Arthur-jonathan/studio-gallery-web)** | Web Full-Stack | Java 17, Spring Boot MVC, Thymeleaf, MySQL, Docker e consumo REST da Google Drive API v3 para listagem automatizada de mídias. | [Site ↗](https://sitebylari.onrender.com/) · [Demo ▶](https://arthur-jonathan.github.io/demos/studio-gallery.html) |
-| **[ecoscan-android](https://github.com/Arthur-jonathan/ecoscan-android)** | Mobile & ESG | Android (Java), scanner de código de barras, integração à OpenFoodFacts REST API, motor de pontuação ODS 3/12, alerta de *greenwashing* e SQLite. | [Testar ▶](https://arthur-jonathan.github.io/demos/ecoscan.html) |
+| **[ecoscan-android](https://github.com/Arthur-jonathan/ecoscan-android)** | Mobile & ESG | Android (Java), scanner de código de barras, integração à OpenFoodFacts REST API, motor de pontuação ODS 3/12, alerta de *greenwashing* e SQLite. | [⬇ APK](https://github.com/Arthur-jonathan/ecoscan-android/releases/download/v1.0.0/EcoScan-v1.0.apk) · [Web ▶](https://arthur-jonathan.github.io/demos/ecoscan.html) |
 | **[smart-garden-iot](https://github.com/Arthur-jonathan/smart-garden-iot)** | IoT & Desktop | Firmware Arduino (`sistema-plantacao.ino`) + aplicação Java Swing em camadas MVC/DAO/ConnectionFactory conectada ao MySQL. | [Simular ▶](https://arthur-jonathan.github.io/demos/smart-garden.html) |
 | **[Arthur-jonathan.github.io](https://github.com/Arthur-jonathan/Arthur-jonathan.github.io)** | 3D Web / Front-end | Sala de estudo 3D interativa em Three.js com IBL físico, texturas procedurais PBR, 6 estações interativas e pipeline GitHub Actions. | [Abrir 3D ↗](https://arthur-jonathan.github.io/) |
 | **[casita-3d](https://github.com/Arthur-jonathan/casita-3d)** | CAD & 3D Web | Projeto arquitetônico 3D interativo com malha `.obj`/`.mtl`, planta técnica ABNT em `.dxf`, cortes/elevações SVG e memorial descritivo. | [Repositório ↗](https://github.com/Arthur-jonathan/casita-3d) |
-| **[quiz-bandeiras-android](https://github.com/Arthur-jonathan/quiz-bandeiras-android)** | Mobile Game | Jogo educativo Android nativo em Java com múltiplas *Activities*, controle de rodadas, feedback visual e sistema de ranking local. | [Jogar ▶](https://arthur-jonathan.github.io/demos/quiz-bandeiras.html) |
+| **[quiz-bandeiras-android](https://github.com/Arthur-jonathan/quiz-bandeiras-android)** | Mobile Game | Jogo educativo Android nativo em Java com múltiplas *Activities*, controle de rodadas, feedback visual e sistema de ranking local. | [⬇ APK](https://github.com/Arthur-jonathan/quiz-bandeiras-android/releases/download/v1.0.0/QuizBandeiras-v1.0.apk) · [Web ▶](https://arthur-jonathan.github.io/demos/quiz-bandeiras.html) |
 
 ---
 
