@@ -7,13 +7,13 @@
 
   <p>
     <a href="https://arthur-jonathan.github.io/">
-      <img src="https://img.shields.io/badge/Sala_de_Estudo_3D-131a29?style=for-the-badge&logo=threedotjs&logoColor=c1f17b" alt="Portfólio 3D Interativo" />
+      <img src="https://img.shields.io/badge/Portf%C3%B3lio_3D-131a29?style=for-the-badge&logo=threedotjs&logoColor=c1f17b" alt="Portfólio 3D Interativo" />
     </a>
     <a href="https://arthur-jonathan.github.io/demos/index.html">
-      <img src="https://img.shields.io/badge/Testar_Demos_no_Navegador-1b2438?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" alt="Central de Demos" />
+      <img src="https://img.shields.io/badge/Demos_Ao_Vivo-1b2438?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" alt="Central de Demos" />
     </a>
     <a href="https://sitebylari.onrender.com/">
-      <img src="https://img.shields.io/badge/Site_by_Lari_(Produ%C3%A7%C3%A3o)-1e293b?style=for-the-badge&logo=springboot&logoColor=6DB33F" alt="Site by Lari" />
+      <img src="https://img.shields.io/badge/Site_by_Lari-1e293b?style=for-the-badge&logo=springboot&logoColor=6DB33F" alt="Site by Lari" />
     </a>
     <a href="https://www.linkedin.com/in/arthur-jonathan-lima/">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
